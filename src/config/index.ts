@@ -36,6 +36,16 @@ export const SITE_CONTENT: SiteContent = {
 		title: 'Skills',
 		categories: [
 			{
+				name: 'AI-assisted development',
+				skills: [
+					'Claude Code',
+					'Custom agent skills and hooks',
+					'MCP integrations',
+					'AI code review in CI',
+					'Multi-agent workflows',
+				],
+			},
+			{
 				name: 'Languages',
 				skills: ['TypeScript', 'JavaScript', 'Python', 'SQL'],
 			},
