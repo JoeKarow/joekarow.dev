@@ -18,7 +18,7 @@
 		"@tailwindcss/vite": "4.3.5",
 		"@vercel/analytics": "2.0.1",
 		"@vercel/speed-insights": "2.1.1",
-		"astro": "7.5.2",
+		"astro": "7.5.3",
 		"tailwindcss": "4.3.5",
 		"typescript": "6.0.3"
 	},
@@ -28,5 +28,5 @@
 		"prettier-plugin-astro": "1.1.2",
 		"prettier-plugin-tailwindcss": "0.8.1"
 	},
-	"packageManager": "bun@1.4.5"
+	"packageManager": "bun@1.5.0"
 }
